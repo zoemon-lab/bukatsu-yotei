@@ -1,0 +1,27 @@
+{
+  "name": "ブカツヨテイ｜部活動の月間・年間予定とガイドライン",
+  "short_name": "ブカツヨテイ",
+  "description": "部の設定：部の名前・顧問・いつもの場所・平日と休日の上限・週の休養日の数。いつもの予定：曜日ごとに活動するか・はじまり／おわり・場所、祝日は休み／土曜と同じ。停止期間：定期テスト前など、部活動をしない期間（名前つき）。月の予定：カレンダーで",
+  "id": "/bukatsu-yotei/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#16a34a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
